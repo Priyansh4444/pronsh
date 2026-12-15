@@ -2,7 +2,6 @@
   "name": "pronsh",
   "version": "0.1.0",
   "private": true,
-  "engines": { "node": "22.x" },
   "packageManager": "bun@1.1.40",
   "scripts": {
     "dev": "next dev --turbopack",

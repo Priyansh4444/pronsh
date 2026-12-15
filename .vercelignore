@@ -1,0 +1,4 @@
+# Vercel only serves a redirect now, so it gets nothing else. Its scanner also refuses this
+# old version of Next.js.
+/*
+!/vercel.json
